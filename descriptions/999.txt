@@ -1,0 +1,7 @@
+Senior Data Platform Lead at Fake Company
+
+Requirements
+* 10+ years of experience in data engineering.
+* 5+ years managing teams.
+* Python, SQL, Spark.
+Update: this role is now open to candidates with 2 years of experience. The requirements above are from an older version of this post.

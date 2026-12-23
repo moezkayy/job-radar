@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+radar.db
+fixtures/
+LOG.md
+scratch.py
+radar/parse_attempt1.py
+descriptions/4503476037.txt
